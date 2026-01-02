@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>CEF Test</title>
+
+<style>
+body {
+    margin: 0;
+    background: transparent;
+    font-family: Arial, sans-serif;
+}
+
+.notify {
+    position: fixed;
+    top: 40px;
+    right: -400px;
+    width: 320px;
+    padding: 16px;
+    background: rgba(0, 0, 0, 0.85);
+    color: #fff;
+    border-radius: 10px;
+    animation: slideIn 0.6s forwards, slideOut 0.6s forwards 4s;
+}
+
+@keyframes slideIn {
+    to { right: 30px; }
+}
+
+@keyframes slideOut {
+    to { right: -400px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="notify">
+    ✅ <b>CEF Funcionando!</b><br>
+    HTML carregado via GitHub Pages.
+</div>
+
+</body>
+</html>
